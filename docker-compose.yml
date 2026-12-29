@@ -1,10 +1,9 @@
+name: trunk-recorder
+
 services:
   trunk-recorder:
     image: trunk-recorder-custom:latest
     pull_policy: never
-    build:
-      context: .
-      dockerfile: Dockerfile
     container_name: trunk-recorder
     network_mode: host
     restart: unless-stopped
