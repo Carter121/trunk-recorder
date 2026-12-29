@@ -34,3 +34,5 @@ debug_recorder.py
 .gitmodules
 user_plugins/*/
 /.claude
+/.env.build-and-send
+/trunk-recorder-custom-*.tar.gz
